@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Series</title>
+</head>
+<body>
+  <h1>Descarga el documento</h1>
+ 
+  <a href="index.docx" download> Descargar archivo</a>
+<script>
+  var password = prompt ("Ingrese la contraseña:");
+  if (password === null) {
+  alert ("Operación cancelada");
+  } else if (password === "admin123") {
+    alert("acceso permitido");
+  } else {
+    alert("Acceso denegado");
+    window.location.href = "https://www.ejemplo.com/acceso-denegado.html"
+  }
+  </script>
+</body>
+</html>
